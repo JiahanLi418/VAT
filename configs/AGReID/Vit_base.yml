@@ -11,7 +11,7 @@ MODEL:
     FEAT_DIM: 768
     PRETRAIN: True
     PRETRAIN_PATH: /data/users/ljh/code/jx_vit_base_p16_224-80ecf9dd.pth
-    STRIDE_SIZE: (16, 16)
+    STRIDE_SIZE: (12, 12)
     DROP_PATH_RATIO: 0.1
     DROP_RATIO: 0.0
     ATT_DROP_RATE: 0.0
